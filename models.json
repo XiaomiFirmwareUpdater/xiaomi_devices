@@ -669,6 +669,14 @@
    "`M025EC`": "Xiaomi 17T Pro China"
   }
  },
+ "venice": {
+  "internal_name": "Q3",
+  "name": "Xiaomi 18",
+  "models": {
+   "`26122PN61G`": "Xiaomi 18 Global",
+   "`M261DB`": "Xiaomi 18 China"
+  }
+ },
  "hongkong": {
   "internal_name": "Q5",
   "name": "Xiaomi 18 Pro",
