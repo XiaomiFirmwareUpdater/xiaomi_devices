@@ -138,6 +138,18 @@
   }
  },
  {
+  "leedsa": {
+   "name": "POCO C95 Pro",
+   "model": "2606FPC72L"
+  }
+ },
+ {
+  "leedsa": {
+   "name": "POCO C95 Pro",
+   "model": "2606FPC72Y"
+  }
+ },
+ {
   "lmi": {
    "name": "POCO F2 Pro",
    "model": "POCO F2 Pro"
@@ -639,6 +651,18 @@
   "tornado": {
    "name": "REDMI 15C 5G",
    "model": "2508CRN2BI"
+  }
+ },
+ {
+  "leedsa": {
+   "name": "REDMI 17",
+   "model": "2606FRN72L"
+  }
+ },
+ {
+  "leedsa": {
+   "name": "REDMI 17",
+   "model": "2606FRN72Y"
   }
  },
  {
