@@ -2143,13 +2143,14 @@
   }
  },
  "mist": {
-  "internal_name": "P19/P19P",
-  "name": "REDMI Note 17 5G/POCO M8 Power",
+  "internal_name": "P19/P19R/P19P",
+  "name": "REDMI Note 17 5G/REDMI Note 18/POCO M8 Power",
   "models": {
    "`26081RA18G`": "REDMI Note 17 5G Global",
    "`26021RN18C`": "REDMI Note 17 5G China",
    "`26021RN18I`": "REDMI Note 17 5G India",
    "`26081RA18L`": "REDMI Note 17 5G Latin America",
+   "`M077CE`": "REDMI Note 18 China",
    "`26021PC18I`": "POCO M8 Power 5G India"
   }
  },
@@ -2173,6 +2174,20 @@
    "`2609FRA74I` `2609FRA56I`": "REDMI Note 17 Pro Max 5G India",
    "`2609FRA74T`": "REDMI Note 17 Pro Max 5G Saudi Arabia",
    "`2609FPC74I`": "POCO X8 Power India"
+  }
+ },
+ "zadar": {
+  "internal_name": "Q16S",
+  "name": "REDMI Note 18 Pro",
+  "models": {
+   "`M540BF`": "REDMI Note 18 Pro China"
+  }
+ },
+ "canberra": {
+  "internal_name": "Q16X",
+  "name": "REDMI Note 18 Pro Max",
+  "models": {
+   "`M841EE`": "REDMI Note 18 Pro Max China"
   }
  },
  "atom": {
@@ -2601,7 +2616,7 @@
   }
  },
  "darwin": {
-  "internal_name": "Q16X",
+  "internal_name": "Q10C",
   "name": "POCO X8s",
   "models": {
    "`2609CPC5FG`": "POCO X8s Global"
@@ -2877,14 +2892,17 @@
   }
  },
  "taiko": {
-  "internal_name": "O84",
-  "name": "REDMI Pad 2",
+  "internal_name": "O84/O84R",
+  "name": "REDMI Pad 2/REDMI Pad 3",
   "models": {
    "`25040RP0AG`": "REDMI Pad 2 Global",
    "`25040RP0AI`": "REDMI Pad 2 India",
    "`25040RP0AE`": "REDMI Pad 2 Europe",
    "`25040RP0AL`": "REDMI Pad 2 Latin America",
-   "`25040RP0AC`": "REDMI Pad 2 China"
+   "`25040RP0AC`": "REDMI Pad 2 China",
+   "`2610FRP38G`": "REDMI Pad 3 Global",
+   "`2610FRP38I`": "REDMI Pad 3 India",
+   "`M887FA`": "REDMI Pad 3 China"
   }
  },
  "koto": {
