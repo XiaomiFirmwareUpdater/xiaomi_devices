@@ -990,6 +990,18 @@
   }
  },
  {
+  "mist": {
+   "name": "REDMI Note 18",
+   "model": "M077CE"
+  }
+ },
+ {
+  "zadar": {
+   "name": "REDMI Note 18 Pro",
+   "model": "M540BF"
+  }
+ },
+ {
   "taiko": {
    "name": "REDMI Pad 2",
    "model": "25040RP0AC"
